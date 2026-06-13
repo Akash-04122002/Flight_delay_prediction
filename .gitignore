@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.pkl
+Dataset/
+Training/
+venv/
+.env
+.DS_Store
